@@ -1,0 +1,124 @@
+========================================
+ARRAYS IN PYTHON — DSA PREPARATION NOTES
+========================================
+
+Focus On Implementation=> Travering=> Accessing=> Performing Operations
+
+I. INTRODUCTION TO ARRAYS
+-------------------------
+- An array is a collection of elements stored at contiguous memory locations.
+- In Python there is no built-in Array datatype, therfore Array is implemented using
+  1. **List** → dynamic, heterogeneous, most commonly used.
+  2. **array (array module)** → fixed type, more memory efficient.
+  3. **NumPy arrays** → optimized for numerical computation, vectorized operations.
+
+Key Properties:
+- Indexing: 0-based.
+- Homogeneity: Lists can store mixed types, but arrays/NumPy enforce type consistency.
+- Mutability: Elements can be updated in place.
+
+Use Cases:
+- Efficient traversal, searching, sorting, and mathematical computations.
+- Foundation for advanced structures (stacks, queues, heaps).
+
+-------------------------------------------------
+II. COMMON ARRAY OPERATIONS (with Python examples)
+-------------------------------------------------
+1. Traversal → iterate through elements
+   for x in arr: print(x)
+
+2. Insertion → arr.insert(pos, val)
+
+3. Deletion → arr.remove(val) or del arr[i]
+
+4. Searching → linear search, binary search (sorted arrays)
+
+5. Updating → arr[i] = new_val
+
+6. Slicing → arr[start:end:step]
+
+7. Aggregations → sum(arr), max(arr), min(arr)
+
+-------------------------------------------------
+III. OPTIMIZATION TECHNIQUES
+-------------------------------------------------
+- Use **NumPy arrays** for large-scale numerical operations (vectorized, faster).
+- Prefer **list comprehensions** over loops for concise and efficient traversal.
+- Use **built-in functions** (sum, max, min) instead of manual loops.
+- For searching in large datasets, use **hashing (dict/set)** instead of linear scans.
+- Space optimization: avoid unnecessary copies, use in-place modifications.
+- Time optimization: apply sliding window, prefix sums, and hashing patterns.
+
+-------------------------------------------------
+IV. INTERVIEW QUESTIONS WITH ANSWERS
+-------------------------------------------------
+Q1: Difference between Python list and array?
+A1: List is dynamic and can store mixed types; array (array module/NumPy) enforces type consistency and is more memory efficient.
+
+Q2: How do you reverse an array in Python?
+A2: arr[::-1] or arr.reverse() (in-place).
+
+Q3: How do you find duplicates in an array?
+A3: Use a set to track seen elements; if element already exists in set, it’s a duplicate.
+
+Q4: What is the time complexity of searching in an unsorted array?
+A4: O(n) for linear search. O(log n) for binary search in sorted arrays.
+
+Q5: How do you optimize sum of subarrays queries?
+A5: Use prefix sums to answer range queries in O(1) after O(n) preprocessing.
+
+Q6: Explain in-place modification with example.
+A6: Modify array without extra space. Example: Move Zeroes → shift non-zero elements forward, fill rest with zeroes.
+
+Q7: How do you rotate an array?
+A7: Use slicing: arr = arr[k:] + arr[:k] (left rotation by k).
+
+-------------------------------------------------
+V. PHASE 1 — ARRAYS PROBLEM SETS
+-------------------------------------------------
+
+Pattern 1 — Traversal
+---------------------
+1. Find Maximum
+2. Find Minimum
+3. Sum of Array
+4. Average
+5. Count Even Numbers
+6. Count Odd Numbers
+7. Reverse Array
+8. Print Alternate Elements
+9. Second Largest
+10. Third Largest
+
+Pattern 2 — Frequency
+---------------------
+1. Frequency of Elements
+2. Majority Element
+3. Find Duplicate
+4. Missing Number
+5. Contains Duplicate
+
+Pattern 3 — Prefix
+------------------
+1. Running Sum
+2. Prefix Sum
+3. Range Sum Query
+4. Pivot Index
+
+Pattern 4 — In-place Modification
+---------------------------------
+1. Move Zeroes
+2. Remove Duplicates
+3. Remove Element
+4. Sort Colors
+
+Pattern 5 — Rotation
+--------------------
+1. Rotate Array
+2. Left Rotation
+3. Right Rotation
+4. Cyclic Rotation
+
+========================================
+END OF ARRAY NOTES
+========================================

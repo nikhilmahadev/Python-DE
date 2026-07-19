@@ -98,12 +98,7 @@ Pattern 2 — Frequency
 4. Missing Number
 5. Contains Duplicate
 
-Pattern 3 — Prefix
-------------------
-1. Running Sum
-2. Prefix Sum
-3. Range Sum Query
-4. Pivot Index
+ 
 
 Pattern 4 — In-place Modification
 ---------------------------------
